@@ -49,7 +49,7 @@ class QuickExtractActivity : AppCompatActivity() {
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.R && !Environment.isExternalStorageManager()) {
             AlertDialog.Builder(this)
                 .setTitle("Cấp quyền lưu vào thư mục hiện tại")
-                .setMessage("Để giải nén thẳng vào đúng thư mục chứa tệp nén, bạn hãy bật quyền \"Cho phép truy cập tất cả tệp\" cho Tri.Le.RAR.")
+                .setMessage("Để giải nén thẳng vào đúng thư mục chứa tệp nén, bạn hãy bật quyền "Cho phép truy cập tất cả tệp" cho Tri.Le.RAR.")
                 .setCancelable(false)
                 .setPositiveButton("Mở Cài đặt") { _, _ ->
                     val settingsIntent = Intent(
@@ -118,7 +118,8 @@ class QuickExtractActivity : AppCompatActivity() {
                 val sec = String.format("%.1f", result.elapsedMs / 1000.0)
                 Toast.makeText(
                     this@QuickExtractActivity,
-                    "Đã giải nén ${result.fileCount} tệp (${sec}s) vào: ${result.destFolder.name}/",
+                    "Đã giải nén ${result.fileCount} tệp (${sec}s) vào:
+${result.destFolder.name}/",
                     Toast.LENGTH_LONG
                 ).show()
                 finish()
