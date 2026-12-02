@@ -236,7 +236,7 @@ object ArchiveExtractor {
         onProgress: (ExtractProgress) -> Unit
     ): Int {
         val archive = try {
-            if (password != null) Archive(file, password) else Archive(file)
+            if (password != null) Archive(file, null, password) else Archive(file)
         } catch (v5: UnsupportedRarV5Exception) {
             throw IllegalStateException("Tệp RAR này dùng chuẩn RAR5 mới. Phiên bản hiện tại hỗ trợ RAR4, ZIP và 7Z.")
         } catch (e: Exception) {
