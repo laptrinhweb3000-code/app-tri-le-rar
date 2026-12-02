@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Tri.Le.RAR</string>
+    <string name="home_subtitle">Giải nén 1 chạm siêu tốc: ZIP • RAR • 7Z</string>
+    <string name="btn_pick_archive">Chọn tệp nén để giải nén ngay</string>
+    <string name="btn_grant_storage">Cấp quyền truy cập tất cả tệp</string>
+</resources>
